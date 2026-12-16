@@ -48,6 +48,11 @@ function EntryList({ entries }: { entries: ExperienceEntry[] }) {
                         </div>
                     </div>
                     <BulletList bullets={entry.bullets} />
+                    {entry.link && (
+                        <a href={entry.link.href} target="_blank" className="inline-block mt-2 text-sm font-semibold text-gray-300 hover:text-white transition underline underline-offset-2">
+                            {entry.link.label} →
+                        </a>
+                    )}
                 </div>
             ))}
         </div>

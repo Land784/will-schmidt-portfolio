@@ -6,6 +6,7 @@ export type ExperienceEntry = {
     date: string
     status?: "Incoming" | "Previous"
     bullets: string[]
+    link?: { href: string; label: string }
 }
 
 export type LeadershipEntry = {
@@ -81,6 +82,7 @@ export const research: ExperienceEntry[] = [
             "AI-based medical image analysis under Prof. Danny Chen",
             "Performed research tasks on real-time surgical segmentation models",
         ],
+        link: { href: "/William_Schmidt_System_One_Research_Report.pdf", label: "Read the research report (PDF)" },
     },
 ];
 

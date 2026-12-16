@@ -14,6 +14,7 @@ type TimelineEntry = {
     company: string;
     status?: string;
     bullets: string[];
+    link?: { href: string; label: string };
 };
 
 const timelineEntries: TimelineEntry[] = [
@@ -63,6 +64,12 @@ function Timeline({ entries }: { entries: TimelineEntry[] }) {
                             <li key={i}>• {bullet}</li>
                         ))}
                     </ul>
+
+                    {entry.link && (
+                        <a href={entry.link.href} target="_blank" className="inline-block mt-2 ml-16 text-sm font-semibold text-gray-300 hover:text-white transition underline underline-offset-2">
+                            {entry.link.label} →
+                        </a>
+                    )}
 
                 </div>
             ))}

@@ -18,6 +18,11 @@ export default function ExperienceSummary() {
                                     {entry.status && <StatusBadge label={entry.status} />}
                                 </p>
                                 <p className="text-gray-400 text-sm">{entry.title}</p>
+                                {entry.link && (
+                                    <a href={entry.link.href} target="_blank" className="text-sm font-semibold text-gray-300 hover:text-white transition underline underline-offset-2">
+                                        {entry.link.label} →
+                                    </a>
+                                )}
                             </div>
                             <p className="text-gray-500 text-sm shrink-0 sm:ml-6">{entry.date}</p>
                         </li>
