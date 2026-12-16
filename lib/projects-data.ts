@@ -4,6 +4,7 @@ export type Project = {
     description: string;
     tech: string[];
     github?: string;
+    link?: { href: string; label: string };
     status?: string;
     underConstruction?: boolean;
 };
@@ -76,13 +77,15 @@ const portfolio: Project = {
 
 const changingLivesGhana: Project = {
     name: "Changing Lives Ghana",
-    hook: "Leading a Notre Dame CS4Good team of about eight students rebuilding the website for Changing Lives Ghana, a nonprofit, so its founder can update every page without touching code.",
+    hook: "Leading a Notre Dame CS4Good team of about eight students that rebuilt the website for Changing Lives Ghana, a nonprofit, so its founder can update every page without touching code. Now live at changinglivesgh.org.",
     description:
-        "Replacing the charity's GoDaddy site-builder page with a static Astro and TypeScript site whose content comes entirely from Sanity. " +
+        "Replaced the charity's GoDaddy site-builder page with a static Astro and TypeScript site whose content comes entirely from Sanity. " +
         "I set up the repo, CI, and the Sanity Studio content schemas, then wired the site to fetch content at build time, with Portable Text rendering and responsive srcset images. " +
-        "The schema requires alt text on every image, and pages target WCAG AA contrast down to 360px wide. Launching on Cloudflare by the end of November 2026.",
+        "Publishing in the Studio triggers a Cloudflare rebuild, so the founder's edits go live in about a minute. " +
+        "The schema requires alt text on every image, pages target WCAG AA contrast down to 360px wide, and old page URLs redirect to their new pages.",
     tech: ["Astro", "TypeScript", "React", "Tailwind CSS v4", "Sanity", "GROQ", "Cloudflare", "GitHub Actions"],
     status: "Team lead",
+    link: { href: "https://changinglivesgh.org", label: "Live site" },
 };
 
 const plated: Project = {
@@ -99,13 +102,15 @@ const plated: Project = {
 
 const trek: Project = {
     name: "Trek: Road Trip Generator",
-    hook: "A road trip planner that builds itineraries and packing lists around what your vehicle can actually do: its fuel range, size, and cargo space.",
+    hook: "A road trip planner that builds day-by-day itineraries around what your vehicle can actually do: its fuel range and which campsites it fits.",
     description:
-        "Building the full stack for Notre Dame's Database Concepts course: a Flask app over a 19-table MySQL schema, server-rendered Jinja pages, " +
-        "and every query hand-written as parameterized SQL with no ORM. Loads 50,407 real vehicle models from fueleconomy.gov and runs on a Notre Dame CSE server. " +
-        "Next up: an itinerary optimizer that splits a route into driving days and picks overnight stops, and a packing solver that decides what gear fits and what gets cut.",
-    tech: ["Python", "Flask", "MySQL", "SQL", "Jinja2", "HTML/CSS"],
+        "Built with a team of three for Notre Dame's Database Concepts course (Fall 2026); I wrote the entire backend and most of the database work. It's a Flask app over a 19-table MySQL schema with server-rendered Jinja pages, " +
+        "and every query is hand-written as parameterized SQL with no ORM. Loads 50,407 vehicle models from fueleconomy.gov and about 685,000 rows of federal recreation data (RIDB) on campgrounds and campsites. " +
+        "An itinerary optimizer picks stops by the traveler's interests, orders them, splits the route into driving days, and chooses a campground each night that fits the vehicle, adding fuel stops from its range and timing the route with the Google Routes API. " +
+        "A compare view ranks every vehicle in the user's garage on the same trip by nights with a campsite, fuel cost, and stops.",
+    tech: ["Python", "Flask", "MySQL", "SQL", "Jinja2", "Google Routes API", "HTML/CSS"],
     status: "Team project",
+    link: { href: "https://youtu.be/5xvo5C1f7Cc", label: "Demo video" },
 };
 
 const rankedBy: Project = {

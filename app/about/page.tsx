@@ -131,7 +131,7 @@ export default function AboutPage() {
                     <div className="flex-shrink-0">
                         <Image
                             src="/about_image.JPG"
-                            alt="About Me"
+                            alt="William Schmidt"
                             width={320}
                             height={320}
                             className="rounded-xl object-cover"

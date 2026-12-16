@@ -41,7 +41,7 @@ export const experience: ExperienceEntry[] = [
     },
     {
         year: "May – Oct 2026",
-        title: "Software Engineering Intern",
+        title: "Software Engineering Intern (Client-Facing / Forward Deployed)",
         company: "BPN Solutions",
         location: "Indianapolis, IN",
         date: "May – Oct 2026",
@@ -51,7 +51,8 @@ export const experience: ExperienceEntry[] = [
             "Built and shipped DEEM's EPA-compliance refrigerant-management web app in Next.js and Fastify over SQL Server, delivering a certification-gated purchase-order system with automated inventory drawdown and reconciliation plus mobile barcode scanning, tracking 40,000+ lbs of refrigerant a year against $59K-per-day EPA penalties",
             "Built an e-commerce site for a Detroit-based planter company, working directly with the client to scope requirements",
             "Drove test-driven development with a 200+ test integration suite on a Dockerized SQL Server, and built GitHub Actions and Vercel CI/CD to auto-deploy on merge",
-            "Engineered a full-stack job-scheduling and profitability platform in Next.js, TypeScript, and Supabase for a landscaping business launching August 2026, replacing quote-by-feel estimating with per-job margin analytics aimed at lifting the owners' margins from 15-20% toward their 40% goal, and automating crew scheduling and SMS alerts",
+            "Architected and delivered a full-stack job scheduling and profitability platform (Next.js, TypeScript, Node.js, Supabase) as sole engineer, scoping requirements directly with the owner of Roots Ops Landscaping",
+            "Built per-job profitability analytics that improved quoting margins by 20%, and automated job scheduling and crew notifications",
         ],
     },
     {
@@ -85,14 +86,14 @@ export const research: ExperienceEntry[] = [
 
 export const leadership: LeadershipEntry[] = [
     {
-        year: "Fall 2026",
+        year: "Aug 2026 – Present",
         title: "CS4Good",
         role: "Project Lead, Changing Lives Ghana",
         company: "CS4Good",
         location: "University of Notre Dame",
-        date: "Fall 2026",
+        date: "Aug 2026 – Present",
         bullets: [
-            "Leading the team building a website for Changing Lives Ghana, a community partner, through Notre Dame's CS4Good club",
+            "Leading the team that rebuilt and launched the website for Changing Lives Ghana, a community partner, through Notre Dame's CS4Good club",
         ],
     },
     {

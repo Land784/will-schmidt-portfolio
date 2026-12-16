@@ -64,15 +64,19 @@ function ProjectCard({ project, lastCommit, featured = false }: { project: Proje
 
             {lastCommit && <LastCommit date={lastCommit} />}
 
-            {project.github && (
+            {[
+                project.link,
+                project.github && { href: project.github, label: "GitHub" },
+            ].map((l) => l && (
                 <a
-                    href={project.github}
+                    key={l.href}
+                    href={l.href}
                     target="_blank"
                     className="inline-flex items-center gap-2 text-sm font-semibold text-white border border-white/30 px-5 py-2.5 rounded-xl w-fit hover:bg-white hover:text-black transition"
                 >
-                    GitHub →
+                    {l.label} →
                 </a>
-            )}
+            ))}
         </TiltCard>
     );
 }
